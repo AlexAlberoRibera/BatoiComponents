@@ -1,0 +1,137 @@
+{
+  "categories": [
+    {
+      "id": "1",
+      "name": "Sobremesa",
+      "imgPath": "ordenadores",
+      "image": "ordenador.png",
+      "description": "Equipos de sobremesa y gamer"
+    },
+    {
+      "id": "2",
+      "name": "Portátiles",
+      "imgPath": "portatiles",
+      "image": "portatil.png",
+      "description": "Portátiles y dispositivos móviles"
+    },
+    {
+      "id": "3",
+      "name": "Tablets",
+      "imgPath": "tablets",
+      "image": "tablet.jpeg",
+      "description": "Tabletas y dispositivos táctiles"
+    }
+  ],
+  "products": [
+    {
+      "id": "1",
+      "category": 1,
+      "name": "Gaming PC",
+      "stock": 10,
+      "price": 1500,
+      "image": "1492-pccom-imperial-amd-ryzen-5-7600x-32gb-2tb-ssd-rtx-5070-windows-11-home-v2-comprar.webp",
+      "description": "High performance gaming desktop",
+      "offer": true
+    },
+    {
+      "id": "2",
+      "name": "MacBook Pro",
+      "description": "Powerful laptop for professionals",
+      "category": 2,
+      "price": 2500,
+      "stock": 5,
+      "image": "1704-lenovo-ideapad-slim-3-gen-8-15irh8-intel-core-i5-13420h-16gb-1tb-ssd-156-comprar.webp",
+      "offer": true
+    },
+    {
+      "id": "3",
+      "name": "Ultrabook",
+      "description": "Lightweight and portable laptop",
+      "category": 2,
+      "price": 1200,
+      "stock": 15,
+      "image": "1144-portatil-acer-nitro-v-15-anv15-52-156-intel-core-i9-13900h-32gb-1tb-rtx-5060-aaeacb6c-fbf3-42ea-b896-feb37223bfea.webp",
+      "offer": false
+    },
+    {
+      "id": "4",
+      "name": "iPad Pro",
+      "description": "High-end tablet with powerful features",
+      "category": 3,
+      "price": 1000,
+      "stock": 8,
+      "image": "1775-apple-ipad-2025-11-wifi-128gb-plata.webp",
+      "offer": false
+    },
+    {
+      "id": "5",
+      "category": 3,
+      "name": "Android Tablet",
+      "stock": 10,
+      "price": 300,
+      "image": "1609-acer-tab-v11-tablet-11-2k-6gb-256gb-20w-8000mah-wifi-ac-and14-funda-champagne-comprar.webp",
+      "description": "Affordable tablet with great performance",
+      "offer": true
+    },
+    {
+      "id": "6",
+      "name": "Desktop PC",
+      "description": "Reliable desktop computer for everyday use",
+      "category": 1,
+      "price": 800,
+      "stock": 12,
+      "image": "1571-pccom-ready-amd-ryzen-7-5800x-32gb-1tb-ssd-rtx-5060-ti-16gb-v2-comprar.webp",
+      "offer": false
+    },
+    {
+      "id": "7",
+      "name": "Gaming Pc",
+      "description": "High performance Pc for gaming",
+      "category": 1,
+      "price": 1800,
+      "stock": 7,
+      "image": "1708-pccom-imperial-amd-ryzen-7-9800x3d-32gb-2tb-ssd-rtx-5070-ti-windows-11-home-v2-comprar.webp",
+      "offer": false
+    },
+    {
+      "id": "8",
+      "name": "Convertible Tablet",
+      "description": "Tablet that can be converted into a laptop",
+      "category": 3,
+      "price": 600,
+      "stock": 10,
+      "image": "1986-tablet-xiaomi-redmi-pad-2-11-8-256gb-wifi-hyperos-gris-grafito-ring-holder-opiniones.webp",
+      "offer": false
+    },
+    {
+      "id": "9",
+      "name": "Workstation PC",
+      "description": "High-end desktop for professional work",
+      "category": 1,
+      "price": 3000,
+      "stock": 4,
+      "image": "1619-pccom-ready-amd-ryzen-7-5800x-32gb-1tb-ssd-rtx-5060-windows-11-home.webp",
+      "offer": true
+    },
+    {
+      "id": "10",
+      "name": "Budget Laptop",
+      "description": "Affordable laptop for everyday tasks",
+      "category": 2,
+      "price": 500,
+      "stock": 25,
+      "image": "1270-portatil-hp-omen-16-ap0033ns-16-amd-ryzen-9-8940hx-32gb-1tb-ssd-rtx-5060-auriculares-gaming-comprar.webp",
+      "offer": true
+    },
+    {
+      "id": "11",
+      "name": "Kids Tablet",
+      "description": "Durable tablet designed for children",
+      "category": 3,
+      "price": 150,
+      "stock": 30,
+      "image": "1870-lenovo-tab-plus-115-2k-8-128gb-wifi-luna-grey.webp",
+      "offer": true
+    }
+  ]
+}
